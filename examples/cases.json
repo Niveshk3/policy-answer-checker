@@ -1,0 +1,20 @@
+[
+  {
+    "name": "supported",
+    "reference": "reference.txt",
+    "answer": "supported_answer.txt",
+    "expected_verdicts": ["supported", "supported"]
+  },
+  {
+    "name": "not supported",
+    "reference": "reference.txt",
+    "answer": "unsupported_answer.txt",
+    "expected_verdicts": ["not_supported"]
+  },
+  {
+    "name": "mixed",
+    "reference": "reference.txt",
+    "answer": "mixed_answer.txt",
+    "expected_verdicts": ["supported", "not_supported"]
+  }
+]
