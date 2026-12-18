@@ -51,3 +51,4 @@ Each result is a `ClaimVerdict` with `claim`, `verdict`, `evidence`, `score`, an
 ## Limitations / what I would change
 
 This is a word-matching baseline, so it can miss paraphrases (for example, "a month" versus "30 days") and can be fooled by claims that reuse policy words while changing their meaning. It also only considers one reference sentence at a time. Given more time, I would add a local semantic model or carefully reviewed retrieval step, compare a claim with combinations of relevant policy sections, and add a separate check for required policy facts that an answer omitted.
+# policy-answer-checker
